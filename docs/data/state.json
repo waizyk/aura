@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T14:33:55.205444+00:00",
+ "generated": "2026-11-29T21:56:09.383992+00:00",
  "session": {
   "code": "CLOSED",
   "label": "Market closed"
@@ -183,7 +183,7 @@
    "tf": "1day",
    "last_bar_close": "2026-11-28T14:30:00+00:00",
    "last_price": 3668.5,
-   "atr": 116.77,
+   "atr": 116.83,
    "ema_fast": 3681.42,
    "ema_slow": 3819.37,
    "ema_trend": 4215.7,
