@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T05:38:44.382877+00:00",
+ "generated": "2026-11-29T14:33:55.205444+00:00",
  "session": {
   "code": "CLOSED",
   "label": "Market closed"
@@ -7,9 +7,9 @@
  "usdzar": 17.3673,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -29.90 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -24.20 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -18.50 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -11.40 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -5.70 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted +0.00 to spot"
  },
  "config": {
   "account": "cent",
@@ -46,7 +46,64 @@
    "rr": 3.0
   }
  },
- "news": [],
+ "news": [
+  {
+   "title": "ISM Manufacturing PMI",
+   "impact": "Medium",
+   "time": "2026-12-01T15:00:00+00:00",
+   "forecast": "55.2",
+   "previous": "55.5"
+  },
+  {
+   "title": "JOLTS Job Openings",
+   "impact": "Medium",
+   "time": "2026-12-01T15:00:00+00:00",
+   "forecast": "7.49M",
+   "previous": "7.52M"
+  },
+  {
+   "title": "ISM Services PMI",
+   "impact": "Medium",
+   "time": "2026-12-03T15:00:00+00:00",
+   "forecast": "54.6",
+   "previous": "54.5"
+  },
+  {
+   "title": "Average Hourly Earnings m/m",
+   "impact": "High",
+   "time": "2026-12-04T13:30:00+00:00",
+   "forecast": "0.3%",
+   "previous": "0.4%"
+  },
+  {
+   "title": "Non-Farm Employment Change",
+   "impact": "High",
+   "time": "2026-12-04T13:30:00+00:00",
+   "forecast": "92K",
+   "previous": "165K"
+  },
+  {
+   "title": "Unemployment Rate",
+   "impact": "High",
+   "time": "2026-12-04T13:30:00+00:00",
+   "forecast": "4.1%",
+   "previous": "4.1%"
+  },
+  {
+   "title": "Prelim UoM Consumer Sentiment",
+   "impact": "Medium",
+   "time": "2026-12-04T15:00:00+00:00",
+   "forecast": "53.1",
+   "previous": "51.0"
+  },
+  {
+   "title": "Prelim UoM Inflation Expectations",
+   "impact": "Medium",
+   "time": "2026-12-04T15:00:00+00:00",
+   "forecast": null,
+   "previous": "4.3%"
+  }
+ ],
  "live_engine": {
   "online": false,
   "last_seen": null
@@ -55,11 +112,11 @@
   "5min": {
    "tf": "5min",
    "last_bar_close": "2026-11-27T18:05:00+00:00",
-   "last_price": 3650.0,
+   "last_price": 3668.5,
    "atr": 6.03,
-   "ema_fast": 3635.12,
-   "ema_slow": 3627.21,
-   "ema_trend": 3662.16,
+   "ema_fast": 3653.62,
+   "ema_slow": 3645.71,
+   "ema_trend": 3680.66,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
@@ -90,11 +147,11 @@
   "15min": {
    "tf": "15min",
    "last_bar_close": "2026-11-27T18:15:00+00:00",
-   "last_price": 3650.0,
+   "last_price": 3668.5,
    "atr": 12.87,
-   "ema_fast": 3639.07,
-   "ema_slow": 3624.96,
-   "ema_trend": 3566.47,
+   "ema_fast": 3657.57,
+   "ema_slow": 3643.46,
+   "ema_trend": 3584.97,
    "trend": "UP",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
@@ -125,11 +182,11 @@
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-11-28T14:30:00+00:00",
-   "last_price": 3650.0,
+   "last_price": 3668.5,
    "atr": 116.77,
-   "ema_fast": 3662.92,
-   "ema_slow": 3800.87,
-   "ema_trend": 4197.2,
+   "ema_fast": 3681.42,
+   "ema_slow": 3819.37,
+   "ema_trend": 4215.7,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
