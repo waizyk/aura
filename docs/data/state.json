@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-04T09:57:53.874800+00:00",
+ "generated": "2026-12-04T18:45:45.478705+00:00",
  "session": {
-  "code": "OK",
-  "label": "London session"
+  "code": "WEAK",
+  "label": "Late New York"
  },
  "usdzar": 17.373,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -23.55 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -23.55 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -23.55 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -28.23 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -28.23 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -28.53 to spot"
  },
  "config": {
   "account": "cent",
@@ -46,43 +46,7 @@
    "rr": 3.0
   }
  },
- "news": [
-  {
-   "title": "Average Hourly Earnings m/m",
-   "impact": "High",
-   "time": "2026-12-04T13:30:00+00:00",
-   "forecast": "0.3%",
-   "previous": "0.4%"
-  },
-  {
-   "title": "Non-Farm Employment Change",
-   "impact": "High",
-   "time": "2026-12-04T13:30:00+00:00",
-   "forecast": "92K",
-   "previous": "165K"
-  },
-  {
-   "title": "Unemployment Rate",
-   "impact": "High",
-   "time": "2026-12-04T13:30:00+00:00",
-   "forecast": "4.1%",
-   "previous": "4.1%"
-  },
-  {
-   "title": "Prelim UoM Consumer Sentiment",
-   "impact": "Medium",
-   "time": "2026-12-04T15:00:00+00:00",
-   "forecast": "53.4",
-   "previous": "51.0"
-  },
-  {
-   "title": "Prelim UoM Inflation Expectations",
-   "impact": "Medium",
-   "time": "2026-12-04T15:00:00+00:00",
-   "forecast": null,
-   "previous": "4.3%"
-  }
- ],
+ "news": [],
  "live_engine": {
   "online": false,
   "last_seen": null
@@ -90,82 +54,128 @@
  "timeframes": {
   "5min": {
    "tf": "5min",
-   "last_bar_close": "2026-12-04T09:52:51+00:00",
-   "last_price": 3639.75,
-   "atr": 4.1,
-   "ema_fast": 3638.91,
-   "ema_slow": 3642.01,
-   "ema_trend": 3666.19,
-   "trend": "DOWN",
-   "position": null,
-   "advice": "NO EDGE on this timeframe: don't trade it",
+   "last_bar_close": "2026-12-04T18:40:41+00:00",
+   "last_price": 3757.37,
+   "atr": 4.98,
+   "ema_fast": 3756.42,
+   "ema_slow": 3749.73,
+   "ema_trend": 3664.71,
+   "trend": "UP",
+   "position": {
+    "side": "LONG",
+    "entry": 3700.27,
+    "sl": 3630.44,
+    "tp1": 3770.1,
+    "tp2": 3839.93,
+    "tp3": 3874.84,
+    "sl_dist": 69.83,
+    "lots": 0.0,
+    "risk_pct": 0.05,
+    "risk_zar": 0.52,
+    "risk_acct": 3.01,
+    "acct_ccy": "USC",
+    "account": "cent",
+    "min_lot_pct": 1.2,
+    "no_edge": false,
+    "opened": "2026-12-04T13:35:00+00:00",
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "live_r": 0.82,
+    "bars_open": 61,
+    "still_enterable": false,
+    "advice": "HOLD: trend intact, let it run"
+   },
+   "advice": "HOLD: trend intact, let it run",
    "stats": {
-    "trades": 130,
-    "win_rate": 0.3,
-    "avg_win": 2.4141,
-    "avg_loss": 1.0873,
-    "payoff": 2.2202,
-    "kelly": -0.0153,
+    "trades": 132,
+    "win_rate": 0.3106,
+    "avg_win": 2.4232,
+    "avg_loss": 1.0847,
+    "payoff": 2.2339,
+    "kelly": 0.002,
     "kelly_ready": true,
-    "no_edge": true,
-    "risk_pct": 0.0,
-    "total_r": -4.7955,
-    "expectancy": -0.0369,
-    "max_dd": 16.0309
+    "no_edge": false,
+    "risk_pct": 0.0501,
+    "total_r": 0.6413,
+    "expectancy": 0.0049,
+    "max_dd": 14.9301
    },
    "next_trade": {
-    "risk_pct": 0.0,
-    "risk_zar": 0.0,
-    "risk_acct": 0.0,
+    "risk_pct": 0.05,
+    "risk_zar": 0.52,
+    "risk_acct": 3.01,
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 13390,
+   "bars": 13501,
    "from_": "2026-09-25T04:00:00+00:00"
   },
   "15min": {
    "tf": "15min",
-   "last_bar_close": "2026-12-04T09:45:00+00:00",
-   "last_price": 3639.25,
-   "atr": 9.22,
-   "ema_fast": 3640.12,
-   "ema_slow": 3652.36,
-   "ema_trend": 3681.95,
-   "trend": "DOWN",
-   "position": null,
-   "advice": "NO EDGE on this timeframe: don't trade it",
+   "last_bar_close": "2026-12-04T18:45:00+00:00",
+   "last_price": 3756.07,
+   "atr": 11.65,
+   "ema_fast": 3752.97,
+   "ema_slow": 3733.09,
+   "ema_trend": 3684.86,
+   "trend": "UP",
+   "position": {
+    "side": "LONG",
+    "entry": 3704.97,
+    "sl": 3629.45,
+    "tp1": 3780.49,
+    "tp2": 3856.01,
+    "tp3": 3931.52,
+    "sl_dist": 75.52,
+    "lots": 0.0,
+    "risk_pct": 0.0,
+    "risk_zar": 0.0,
+    "risk_acct": 0.0,
+    "acct_ccy": "USC",
+    "account": "cent",
+    "min_lot_pct": 1.3,
+    "no_edge": true,
+    "opened": "2026-12-04T13:45:00+00:00",
+    "tp1_hit": false,
+    "tp2_hit": false,
+    "live_r": 0.68,
+    "bars_open": 20,
+    "still_enterable": false,
+    "advice": "HOLD: trend intact, let it run"
+   },
+   "advice": "HOLD: trend intact, let it run",
    "stats": {
-    "trades": 72,
-    "win_rate": 0.1667,
-    "avg_win": 2.9585,
-    "avg_loss": 1.0272,
-    "payoff": 2.8802,
-    "kelly": -0.1227,
+    "trades": 71,
+    "win_rate": 0.169,
+    "avg_win": 2.9582,
+    "avg_loss": 1.0265,
+    "payoff": 2.8818,
+    "kelly": -0.1193,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -26.1283,
-    "expectancy": -0.3629,
-    "max_dd": 34.4404
+    "total_r": -25.067,
+    "expectancy": -0.3531,
+    "max_dd": 33.3778
    },
    "next_trade": {
     "risk_pct": 0.0,
     "risk_zar": 0.0,
     "risk_acct": 0.0,
     "typical_lots": 0.0,
-    "min_lot_pct": 0.2
+    "min_lot_pct": 0.3
    },
-   "bars": 4478,
+   "bars": 4514,
    "from_": "2026-09-25T04:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-12-04T05:00:00+00:00",
-   "last_price": 3747.35,
+   "last_price": 3742.37,
    "atr": 113.87,
-   "ema_fast": 3664.62,
-   "ema_slow": 3753.17,
-   "ema_trend": 4171.12,
+   "ema_fast": 3659.64,
+   "ema_slow": 3748.19,
+   "ema_trend": 4166.14,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
