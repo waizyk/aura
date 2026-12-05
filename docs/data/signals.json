@@ -1,6 +1,22 @@
 {
  "events": [
   {
+   "key": "15min|TP1|2026-12-04T19:00:00+00:00",
+   "tf": "15min",
+   "event": "TP1",
+   "bar_close": "2026-12-04T19:15:00+00:00",
+   "price": 3783.45,
+   "note": "TP1 reached: trade is working, keep holding"
+  },
+  {
+   "key": "5min|TP1|2026-12-04T19:05:00+00:00",
+   "tf": "5min",
+   "event": "TP1",
+   "bar_close": "2026-12-04T19:10:00+00:00",
+   "price": 3781.75,
+   "note": "TP1 reached: trade is working, keep holding"
+  },
+  {
    "key": "5min|WARNING|2026-12-04T14:45:00+00:00",
    "tf": "5min",
    "event": "WARNING",
@@ -3879,25 +3895,6 @@
    "bar_close": "2026-11-06T18:55:00+00:00",
    "price": 4075.7,
    "note": "TP2 reached: keep holding for the final target"
-  },
-  {
-   "key": "15min|SL|2026-11-06T18:30:00+00:00",
-   "tf": "15min",
-   "event": "SL",
-   "bar_close": "2026-11-06T18:45:00+00:00",
-   "price": 4071.2,
-   "r": -1.0,
-   "side": "SHORT",
-   "entry": 4058.6,
-   "note": "Stop loss hit"
-  },
-  {
-   "key": "5min|WARNING|2026-11-06T18:05:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-11-06T18:10:00+00:00",
-   "price": 4060.1,
-   "note": "HOLD (warning: rejection confirmed)"
   }
  ],
  "seen": [
@@ -4263,6 +4260,7 @@
   "15min|TP1|2026-11-24T06:00:00+00:00",
   "15min|TP1|2026-11-25T13:30:00+00:00",
   "15min|TP1|2026-12-03T09:45:00+00:00",
+  "15min|TP1|2026-12-04T19:00:00+00:00",
   "15min|TP2|2026-07-29T18:00:00+00:00",
   "15min|TP2|2026-08-04T13:45:00+00:00",
   "15min|TP2|2026-08-05T02:15:00+00:00",
@@ -6269,6 +6267,7 @@
   "5min|TP1|2026-12-03T06:40:00+00:00",
   "5min|TP1|2026-12-03T09:50:00+00:00",
   "5min|TP1|2026-12-03T19:05:00+00:00",
+  "5min|TP1|2026-12-04T19:05:00+00:00",
   "5min|TP2|2026-08-07T05:55:00+00:00",
   "5min|TP2|2026-08-10T05:45:00+00:00",
   "5min|TP2|2026-08-10T15:50:00+00:00",
