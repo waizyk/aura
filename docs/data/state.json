@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-05T01:24:33.079033+00:00",
+ "generated": "2026-12-06T05:49:44.777446+00:00",
  "session": {
   "code": "CLOSED",
   "label": "Market closed"
  },
- "usdzar": 17.4067,
+ "usdzar": 17.4085,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -24.95 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -24.95 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -24.95 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted +11.85 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted +11.85 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted +11.85 to spot"
  },
  "config": {
   "account": "cent",
@@ -46,7 +46,71 @@
    "rr": 3.0
   }
  },
- "news": [],
+ "news": [
+  {
+   "title": "Federal Funds Rate",
+   "impact": "High",
+   "time": "2026-12-09T19:00:00+00:00",
+   "forecast": "4.25%",
+   "previous": "4.00%"
+  },
+  {
+   "title": "FOMC Economic Projections",
+   "impact": "High",
+   "time": "2026-12-09T19:00:00+00:00",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "FOMC Statement",
+   "impact": "High",
+   "time": "2026-12-09T19:00:00+00:00",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "FOMC Press Conference",
+   "impact": "High",
+   "time": "2026-12-09T19:30:00+00:00",
+   "forecast": null,
+   "previous": null
+  },
+  {
+   "title": "Core CPI m/m",
+   "impact": "High",
+   "time": "2026-12-10T13:30:00+00:00",
+   "forecast": "0.2%",
+   "previous": "0.3%"
+  },
+  {
+   "title": "Core CPI y/y",
+   "impact": "High",
+   "time": "2026-12-10T13:30:00+00:00",
+   "forecast": "2.9%",
+   "previous": "2.6%"
+  },
+  {
+   "title": "CPI m/m",
+   "impact": "High",
+   "time": "2026-12-10T13:30:00+00:00",
+   "forecast": "-0.1%",
+   "previous": "0.4%"
+  },
+  {
+   "title": "CPI y/y",
+   "impact": "High",
+   "time": "2026-12-10T13:30:00+00:00",
+   "forecast": "3.7%",
+   "previous": "3.7%"
+  },
+  {
+   "title": "FOMC Member Waller Speaks",
+   "impact": "Medium",
+   "time": "2026-12-11T19:00:00+00:00",
+   "forecast": null,
+   "previous": null
+  }
+ ],
  "live_engine": {
   "online": false,
   "last_seen": null
@@ -56,18 +120,18 @@
    "tf": "5min",
    "last_bar_close": "2026-12-04T22:04:58+00:00",
    "last_price": 3795.15,
-   "atr": 4.35,
-   "ema_fast": 3789.77,
-   "ema_slow": 3783.39,
-   "ema_trend": 3671.81,
+   "atr": 6.7,
+   "ema_fast": 3816.81,
+   "ema_slow": 3816.1,
+   "ema_trend": 3708.55,
    "trend": "UP",
    "position": {
     "side": "LONG",
-    "entry": 3703.75,
-    "sl": 3633.72,
-    "tp1": 3773.78,
-    "tp2": 3843.8,
-    "tp3": 3878.82,
+    "entry": 3740.55,
+    "sl": 3670.52,
+    "tp1": 3810.58,
+    "tp2": 3880.6,
+    "tp3": 3915.62,
     "sl_dist": 70.03,
     "lots": 0.0,
     "risk_pct": 0.0,
@@ -80,24 +144,24 @@
     "opened": "2026-12-04T13:35:00+00:00",
     "tp1_hit": true,
     "tp2_hit": false,
-    "live_r": 1.31,
+    "live_r": 0.78,
     "bars_open": 101,
     "still_enterable": false,
-    "advice": "HOLD: trend intact, let it run"
+    "advice": "HOLD (warning: closed past slow EMA)"
    },
-   "advice": "HOLD: trend intact, let it run",
+   "advice": "HOLD (warning: closed past slow EMA)",
    "stats": {
-    "trades": 131,
-    "win_rate": 0.2977,
-    "avg_win": 2.4141,
-    "avg_loss": 1.0868,
-    "payoff": 2.2213,
-    "kelly": -0.0184,
+    "trades": 128,
+    "win_rate": 0.2969,
+    "avg_win": 2.4138,
+    "avg_loss": 1.0842,
+    "payoff": 2.2264,
+    "kelly": -0.0189,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -5.8338,
-    "expectancy": -0.0445,
+    "total_r": -5.8507,
+    "expectancy": -0.0457,
     "max_dd": 16.0309
    },
    "next_trade": {
@@ -107,25 +171,25 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 13536,
-   "from_": "2026-09-25T04:00:00+00:00"
+   "bars": 13332,
+   "from_": "2026-09-27T22:10:00+00:00"
   },
   "15min": {
    "tf": "15min",
    "last_bar_close": "2026-12-04T22:14:58+00:00",
    "last_price": 3795.15,
-   "atr": 9.02,
-   "ema_fast": 3787.24,
-   "ema_slow": 3773.18,
-   "ema_trend": 3700.75,
+   "atr": 11.04,
+   "ema_fast": 3810.79,
+   "ema_slow": 3803.59,
+   "ema_trend": 3736.82,
    "trend": "UP",
    "position": {
     "side": "LONG",
-    "entry": 3708.75,
-    "sl": 3632.73,
-    "tp1": 3784.77,
-    "tp2": 3860.79,
-    "tp3": 3936.81,
+    "entry": 3745.55,
+    "sl": 3669.53,
+    "tp1": 3821.57,
+    "tp2": 3897.59,
+    "tp3": 3973.61,
     "sl_dist": 76.02,
     "lots": 0.0,
     "risk_pct": 0.0,
@@ -138,24 +202,24 @@
     "opened": "2026-12-04T13:45:00+00:00",
     "tp1_hit": true,
     "tp2_hit": false,
-    "live_r": 1.14,
+    "live_r": 0.65,
     "bars_open": 33,
     "still_enterable": false,
-    "advice": "HOLD: trend intact, let it run"
+    "advice": "HOLD (warning: closed past slow EMA)"
    },
-   "advice": "HOLD: trend intact, let it run",
+   "advice": "HOLD (warning: closed past slow EMA)",
    "stats": {
-    "trades": 72,
-    "win_rate": 0.1667,
+    "trades": 71,
+    "win_rate": 0.169,
     "avg_win": 2.9585,
-    "avg_loss": 1.0272,
-    "payoff": 2.8802,
-    "kelly": -0.1227,
+    "avg_loss": 1.0268,
+    "payoff": 2.8811,
+    "kelly": -0.1194,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -26.1283,
-    "expectancy": -0.3629,
+    "total_r": -25.0821,
+    "expectancy": -0.3533,
     "max_dd": 34.4404
    },
    "next_trade": {
@@ -165,17 +229,17 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.2
    },
-   "bars": 4528,
-   "from_": "2026-09-25T04:00:00+00:00"
+   "bars": 4460,
+   "from_": "2026-09-27T22:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
-   "last_bar_close": "2026-12-04T05:00:00+00:00",
-   "last_price": 3745.95,
-   "atr": 113.87,
-   "ema_fast": 3663.22,
-   "ema_slow": 3751.77,
-   "ema_trend": 4169.72,
+   "last_bar_close": "2026-12-05T05:00:00+00:00",
+   "last_price": 3795.15,
+   "atr": 117.75,
+   "ema_fast": 3719.04,
+   "ema_slow": 3789.17,
+   "ema_trend": 4202.43,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
@@ -198,10 +262,10 @@
     "risk_zar": 3.69,
     "risk_acct": 21.19,
     "typical_lots": 0.0,
-    "min_lot_pct": 2.5
+    "min_lot_pct": 2.6
    },
    "bars": 2515,
-   "from_": "2016-12-05T05:00:00+00:00"
+   "from_": "2016-12-06T05:00:00+00:00"
   }
  }
 }
