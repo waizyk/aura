@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-11T09:34:49.151906+00:00",
+ "generated": "2026-12-12T02:51:28.105435+00:00",
  "session": {
-  "code": "OK",
-  "label": "London session"
+  "code": "CLOSED",
+  "label": "Market closed"
  },
- "usdzar": 17.5479,
+ "usdzar": 17.4616,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -25.01 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -25.01 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -25.01 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -21.98 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -21.98 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -21.98 to spot"
  },
  "config": {
   "account": "cent",
@@ -46,15 +46,7 @@
    "rr": 3.0
   }
  },
- "news": [
-  {
-   "title": "FOMC Member Waller Speaks",
-   "impact": "Medium",
-   "time": "2026-12-11T19:00:00+00:00",
-   "forecast": null,
-   "previous": null
-  }
- ],
+ "news": [],
  "live_engine": {
   "online": false,
   "last_seen": null
@@ -62,62 +54,62 @@
  "timeframes": {
   "5min": {
    "tf": "5min",
-   "last_bar_close": "2026-12-11T09:29:45+00:00",
-   "last_price": 3727.39,
-   "atr": 5.7,
-   "ema_fast": 3716.58,
-   "ema_slow": 3698.23,
-   "ema_trend": 3723.8,
+   "last_bar_close": "2026-12-11T22:04:55+00:00",
+   "last_price": 3731.42,
+   "atr": 2.9,
+   "ema_fast": 3728.3,
+   "ema_slow": 3724.74,
+   "ema_trend": 3726.1,
    "trend": "UP",
    "position": null,
    "advice": "WAIT for a signal",
    "stats": {
-    "trades": 119,
-    "win_rate": 0.3193,
+    "trades": 121,
+    "win_rate": 0.314,
     "avg_win": 2.4226,
-    "avg_loss": 1.0794,
-    "payoff": 2.2445,
-    "kelly": 0.0161,
+    "avg_loss": 1.0789,
+    "payoff": 2.2454,
+    "kelly": 0.0086,
     "kelly_ready": true,
     "no_edge": false,
-    "risk_pct": 0.4016,
-    "total_r": 4.6312,
-    "expectancy": 0.0389,
+    "risk_pct": 0.214,
+    "total_r": 2.5092,
+    "expectancy": 0.0207,
     "max_dd": 14.9301
    },
    "next_trade": {
-    "risk_pct": 0.4,
-    "risk_zar": 4.23,
-    "risk_acct": 24.1,
+    "risk_pct": 0.21,
+    "risk_zar": 2.24,
+    "risk_acct": 12.84,
     "typical_lots": 0.03,
     "min_lot_pct": 0.1
    },
-   "bars": 13391,
+   "bars": 13542,
    "from_": "2026-10-02T04:00:00+00:00"
   },
   "15min": {
    "tf": "15min",
-   "last_bar_close": "2026-12-11T09:30:00+00:00",
-   "last_price": 3726.39,
-   "atr": 10.4,
-   "ema_fast": 3704.29,
-   "ema_slow": 3685.01,
-   "ema_trend": 3728.06,
-   "trend": "DOWN",
+   "last_bar_close": "2026-12-11T22:14:55+00:00",
+   "last_price": 3731.42,
+   "atr": 6.64,
+   "ema_fast": 3726.74,
+   "ema_slow": 3722.74,
+   "ema_trend": 3726.84,
+   "trend": "UP",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 62,
-    "win_rate": 0.1452,
+    "trades": 63,
+    "win_rate": 0.1429,
     "avg_win": 2.7062,
-    "avg_loss": 1.0236,
-    "payoff": 2.6438,
-    "kelly": -0.1782,
+    "avg_loss": 1.0234,
+    "payoff": 2.6444,
+    "kelly": -0.1813,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -29.8953,
-    "expectancy": -0.4822,
+    "total_r": -30.9068,
+    "expectancy": -0.4906,
     "max_dd": 33.3778
    },
    "next_trade": {
@@ -125,19 +117,19 @@
     "risk_zar": 0.0,
     "risk_acct": 0.0,
     "typical_lots": 0.0,
-    "min_lot_pct": 0.2
+    "min_lot_pct": 0.1
    },
-   "bars": 4477,
+   "bars": 4528,
    "from_": "2026-10-02T04:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-12-11T05:00:00+00:00",
-   "last_price": 3720.79,
+   "last_price": 3723.82,
    "atr": 115.92,
-   "ema_fast": 3724.5,
-   "ema_slow": 3753.47,
-   "ema_trend": 4149.56,
+   "ema_fast": 3727.53,
+   "ema_slow": 3756.5,
+   "ema_trend": 4152.59,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
@@ -157,7 +149,7 @@
    },
    "next_trade": {
     "risk_pct": 0.35,
-    "risk_zar": 3.72,
+    "risk_zar": 3.7,
     "risk_acct": 21.19,
     "typical_lots": 0.0,
     "min_lot_pct": 2.5
