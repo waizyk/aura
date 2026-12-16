@@ -1,6 +1,17 @@
 {
  "events": [
   {
+   "key": "15min|TP|2026-12-16T08:15:00+00:00",
+   "tf": "15min",
+   "event": "TP",
+   "bar_close": "2026-12-16T08:30:00+00:00",
+   "price": 3671.31,
+   "r": 3.0,
+   "side": "SHORT",
+   "entry": 3700.81,
+   "note": "Final take profit hit"
+  },
+  {
    "key": "5min|SL|2026-12-16T05:55:00+00:00",
    "tf": "5min",
    "event": "SL",
@@ -3516,17 +3527,6 @@
    "bar_close": "2026-11-19T12:30:00+00:00",
    "price": 3721.2,
    "note": "TP1 reached: trade is working, keep holding"
-  },
-  {
-   "key": "5min|SL|2026-11-19T11:30:00+00:00",
-   "tf": "5min",
-   "event": "SL",
-   "bar_close": "2026-11-19T11:35:00+00:00",
-   "price": 3734.2,
-   "r": -1.0,
-   "side": "SHORT",
-   "entry": 3730.2,
-   "note": "Stop loss hit"
   }
  ],
  "seen": [
@@ -4015,6 +4015,7 @@
   "15min|TP|2026-12-03T10:00:00+00:00",
   "15min|TP|2026-12-11T00:15:00+00:00",
   "15min|TP|2026-12-14T15:00:00+00:00",
+  "15min|TP|2026-12-16T08:15:00+00:00",
   "15min|WARNING|2026-08-06T15:00:00+00:00",
   "15min|WARNING|2026-08-07T20:15:00+00:00",
   "15min|WARNING|2026-08-07T20:45:00+00:00",
