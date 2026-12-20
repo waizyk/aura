@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T19:27:13.971725+00:00",
+ "generated": "2026-12-20T22:38:55.422572+00:00",
  "session": {
   "code": "CLOSED",
   "label": "Market closed"
@@ -86,25 +86,25 @@
    "last_bar_close": "2026-12-18T22:04:56+00:00",
    "last_price": 3657.75,
    "atr": 2.44,
-   "ema_fast": 3653.43,
+   "ema_fast": 3653.42,
    "ema_slow": 3651.68,
-   "ema_trend": 3691.91,
+   "ema_trend": 3691.92,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 106,
-    "win_rate": 0.2736,
-    "avg_win": 2.4308,
-    "avg_loss": 1.0796,
-    "payoff": 2.2517,
-    "kelly": -0.049,
+    "trades": 110,
+    "win_rate": 0.2818,
+    "avg_win": 2.4298,
+    "avg_loss": 1.0783,
+    "payoff": 2.2533,
+    "kelly": -0.0369,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -12.632,
-    "expectancy": -0.1192,
-    "max_dd": 16.7163
+    "total_r": -9.8635,
+    "expectancy": -0.0897,
+    "max_dd": 14.9301
    },
    "next_trade": {
     "risk_pct": 0.0,
@@ -113,7 +113,7 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 13331,
+   "bars": 13337,
    "from_": "2026-10-11T22:10:00+00:00"
   },
   "15min": {
@@ -121,25 +121,25 @@
    "last_bar_close": "2026-12-18T22:14:56+00:00",
    "last_price": 3657.75,
    "atr": 5.52,
-   "ema_fast": 3653.29,
-   "ema_slow": 3651.08,
-   "ema_trend": 3666.4,
+   "ema_fast": 3653.3,
+   "ema_slow": 3651.09,
+   "ema_trend": 3666.41,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 62,
-    "win_rate": 0.1935,
-    "avg_win": 2.7711,
-    "avg_loss": 1.0039,
-    "payoff": 2.7604,
-    "kelly": -0.0986,
+    "trades": 61,
+    "win_rate": 0.1967,
+    "avg_win": 2.7721,
+    "avg_loss": 1.0026,
+    "payoff": 2.7648,
+    "kelly": -0.0938,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -16.9409,
-    "expectancy": -0.2732,
-    "max_dd": 22.66
+    "total_r": -15.8648,
+    "expectancy": -0.2601,
+    "max_dd": 21.5969
    },
    "next_trade": {
     "risk_pct": 0.0,
