@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-21T01:33:40.827260+00:00",
+ "generated": "2026-12-21T07:54:45.349318+00:00",
  "session": {
-  "code": "QUIET",
-  "label": "Asia session"
+  "code": "OK",
+  "label": "London session"
  },
  "usdzar": 17.7455,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -18.95 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -19.05 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -19.05 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -15.10 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -15.10 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -15.10 to spot"
  },
  "config": {
   "account": "cent",
@@ -83,28 +83,28 @@
  "timeframes": {
   "5min": {
    "tf": "5min",
-   "last_bar_close": "2026-12-21T01:28:34+00:00",
-   "last_price": 3669.25,
-   "atr": 4.39,
-   "ema_fast": 3674.43,
-   "ema_slow": 3670.71,
-   "ema_trend": 3692.7,
+   "last_bar_close": "2026-12-21T07:49:14+00:00",
+   "last_price": 3654.5,
+   "atr": 3.12,
+   "ema_fast": 3654.73,
+   "ema_slow": 3657.69,
+   "ema_trend": 3695.04,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 110,
-    "win_rate": 0.2818,
-    "avg_win": 2.4298,
-    "avg_loss": 1.0783,
-    "payoff": 2.2533,
-    "kelly": -0.0369,
+    "trades": 107,
+    "win_rate": 0.2804,
+    "avg_win": 2.4302,
+    "avg_loss": 1.0796,
+    "payoff": 2.2511,
+    "kelly": -0.0393,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -9.8635,
-    "expectancy": -0.0897,
-    "max_dd": 14.9301
+    "total_r": -10.2208,
+    "expectancy": -0.0955,
+    "max_dd": 16.7163
    },
    "next_trade": {
     "risk_pct": 0.0,
@@ -113,33 +113,33 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 13364,
-   "from_": "2026-10-11T22:10:00+00:00"
+   "bars": 13339,
+   "from_": "2026-10-12T04:00:00+00:00"
   },
   "15min": {
    "tf": "15min",
-   "last_bar_close": "2026-12-21T01:30:00+00:00",
-   "last_price": 3669.25,
-   "atr": 7.35,
-   "ema_fast": 3672.52,
-   "ema_slow": 3665.59,
-   "ema_trend": 3668.18,
-   "trend": "UP",
+   "last_bar_close": "2026-12-21T07:45:00+00:00",
+   "last_price": 3654.5,
+   "atr": 7.09,
+   "ema_fast": 3656.86,
+   "ema_slow": 3660.36,
+   "ema_trend": 3670.17,
+   "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 61,
-    "win_rate": 0.1967,
-    "avg_win": 2.7721,
-    "avg_loss": 1.0026,
-    "payoff": 2.7648,
-    "kelly": -0.0938,
+    "trades": 62,
+    "win_rate": 0.1935,
+    "avg_win": 2.7711,
+    "avg_loss": 1.0039,
+    "payoff": 2.7604,
+    "kelly": -0.0986,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -15.8648,
-    "expectancy": -0.2601,
-    "max_dd": 21.5969
+    "total_r": -16.9402,
+    "expectancy": -0.2732,
+    "max_dd": 22.66
    },
    "next_trade": {
     "risk_pct": 0.0,
@@ -148,17 +148,17 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.2
    },
-   "bars": 4468,
-   "from_": "2026-10-11T22:00:00+00:00"
+   "bars": 4461,
+   "from_": "2026-10-12T04:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-12-19T05:00:00+00:00",
-   "last_price": 3658.85,
+   "last_price": 3662.8,
    "atr": 108.19,
-   "ema_fast": 3693.12,
-   "ema_slow": 3725.92,
-   "ema_trend": 4128.09,
+   "ema_fast": 3697.07,
+   "ema_slow": 3729.87,
+   "ema_trend": 4132.04,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
@@ -183,8 +183,8 @@
     "typical_lots": 0.0,
     "min_lot_pct": 2.3
    },
-   "bars": 2515,
-   "from_": "2016-12-20T05:00:00+00:00"
+   "bars": 2514,
+   "from_": "2016-12-21T05:00:00+00:00"
   }
  }
 }
