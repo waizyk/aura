@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-23T13:16:27.906065+00:00",
+ "generated": "2026-12-23T19:37:22.770434+00:00",
  "session": {
-  "code": "BEST",
-  "label": "New York open"
+  "code": "WEAK",
+  "label": "Late New York"
  },
  "usdzar": 17.813,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -18.13 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -18.13 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -18.13 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -12.14 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -12.14 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -12.14 to spot"
  },
  "config": {
   "account": "cent",
@@ -46,29 +46,7 @@
    "rr": 3.0
   }
  },
- "news": [
-  {
-   "title": "Core PCE Price Index m/m",
-   "impact": "High",
-   "time": "2026-12-23T13:30:00+00:00",
-   "forecast": "0.2%",
-   "previous": "0.3%"
-  },
-  {
-   "title": "Final GDP q/q",
-   "impact": "High",
-   "time": "2026-12-23T13:30:00+00:00",
-   "forecast": "4.3%",
-   "previous": "4.3%"
-  },
-  {
-   "title": "Final GDP Price Index q/q",
-   "impact": "Medium",
-   "time": "2026-12-23T13:30:00+00:00",
-   "forecast": "1.9%",
-   "previous": "1.9%"
-  }
- ],
+ "news": [],
  "live_engine": {
   "online": false,
   "last_seen": null
@@ -76,28 +54,28 @@
  "timeframes": {
   "5min": {
    "tf": "5min",
-   "last_bar_close": "2026-12-23T13:11:24+00:00",
-   "last_price": 3597.77,
-   "atr": 2.85,
-   "ema_fast": 3597.46,
-   "ema_slow": 3598.94,
-   "ema_trend": 3656.37,
+   "last_bar_close": "2026-12-23T19:32:18+00:00",
+   "last_price": 3608.06,
+   "atr": 2.62,
+   "ema_fast": 3608.72,
+   "ema_slow": 3604.89,
+   "ema_trend": 3658.23,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 108,
-    "win_rate": 0.2963,
-    "avg_win": 2.4222,
-    "avg_loss": 1.0803,
-    "payoff": 2.2421,
-    "kelly": -0.0176,
+    "trades": 112,
+    "win_rate": 0.3036,
+    "avg_win": 2.4217,
+    "avg_loss": 1.079,
+    "payoff": 2.2444,
+    "kelly": -0.0067,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -4.5932,
-    "expectancy": -0.0425,
-    "max_dd": 12.6218
+    "total_r": -1.8253,
+    "expectancy": -0.0163,
+    "max_dd": 14.7616
    },
    "next_trade": {
     "risk_pct": 0.0,
@@ -106,33 +84,33 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 13428,
+   "bars": 13510,
    "from_": "2026-10-14T04:00:00+00:00"
   },
   "15min": {
    "tf": "15min",
-   "last_bar_close": "2026-12-23T13:15:00+00:00",
-   "last_price": 3598.37,
-   "atr": 5.39,
-   "ema_fast": 3598.61,
-   "ema_slow": 3599.1,
-   "ema_trend": 3608.73,
+   "last_bar_close": "2026-12-23T19:30:00+00:00",
+   "last_price": 3608.76,
+   "atr": 6.57,
+   "ema_fast": 3606.35,
+   "ema_slow": 3601.43,
+   "ema_trend": 3610.44,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 63,
-    "win_rate": 0.1905,
-    "avg_win": 2.7741,
-    "avg_loss": 1.0056,
-    "payoff": 2.7587,
-    "kelly": -0.103,
+    "trades": 62,
+    "win_rate": 0.1935,
+    "avg_win": 2.7752,
+    "avg_loss": 1.0044,
+    "payoff": 2.763,
+    "kelly": -0.0983,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -17.995,
-    "expectancy": -0.2856,
-    "max_dd": 21.6388
+    "total_r": -16.918,
+    "expectancy": -0.2729,
+    "max_dd": 20.5756
    },
    "next_trade": {
     "risk_pct": 0.0,
@@ -141,17 +119,17 @@
     "typical_lots": 0.0,
     "min_lot_pct": 0.1
    },
-   "bars": 4490,
+   "bars": 4515,
    "from_": "2026-10-14T04:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-12-23T05:00:00+00:00",
-   "last_price": 3589.17,
+   "last_price": 3595.16,
    "atr": 103.01,
-   "ema_fast": 3660.87,
-   "ema_slow": 3705.31,
-   "ema_trend": 4118.6,
+   "ema_fast": 3666.86,
+   "ema_slow": 3711.3,
+   "ema_trend": 4124.59,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
