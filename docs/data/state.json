@@ -1,15 +1,15 @@
 {
- "generated": "2026-12-24T18:43:31.358079+00:00",
+ "generated": "2026-12-24T23:15:40.620759+00:00",
  "session": {
-  "code": "WEAK",
-  "label": "Late New York"
+  "code": "QUIET",
+  "label": "Asia session"
  },
  "usdzar": 17.7929,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -8.14 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -9.64 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -8.74 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -9.11 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -10.61 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -9.71 to spot"
  },
  "config": {
   "account": "cent",
@@ -55,11 +55,11 @@
   "5min": {
    "tf": "5min",
    "last_bar_close": "2026-12-24T18:05:00+00:00",
-   "last_price": 3637.96,
+   "last_price": 3636.99,
    "atr": 3.15,
-   "ema_fast": 3638.31,
-   "ema_slow": 3640.0,
-   "ema_trend": 3659.04,
+   "ema_fast": 3637.34,
+   "ema_slow": 3639.03,
+   "ema_trend": 3658.07,
    "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
@@ -90,11 +90,11 @@
   "15min": {
    "tf": "15min",
    "last_bar_close": "2026-12-24T18:15:00+00:00",
-   "last_price": 3637.96,
+   "last_price": 3636.99,
    "atr": 6.22,
-   "ema_fast": 3638.18,
-   "ema_slow": 3637.95,
-   "ema_trend": 3620.85,
+   "ema_fast": 3637.21,
+   "ema_slow": 3636.98,
+   "ema_trend": 3619.88,
    "trend": "UP",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
@@ -125,11 +125,11 @@
   "1day": {
    "tf": "1day",
    "last_bar_close": "2026-12-24T05:00:00+00:00",
-   "last_price": 3609.86,
+   "last_price": 3608.89,
    "atr": 99.98,
-   "ema_fast": 3658.18,
-   "ema_slow": 3705.17,
-   "ema_trend": 4122.84,
+   "ema_fast": 3657.21,
+   "ema_slow": 3704.2,
+   "ema_trend": 4121.87,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
