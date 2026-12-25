@@ -1,8 +1,8 @@
 {
- "generated": "2026-12-25T03:10:36.389546+00:00",
+ "generated": "2026-12-25T10:29:13.776348+00:00",
  "session": {
-  "code": "QUIET",
-  "label": "Asia session"
+  "code": "OK",
+  "label": "London session"
  },
  "usdzar": 17.7356,
  "usdzar_source": "open.er-api.com",
