@@ -1,6 +1,62 @@
 {
  "events": [
   {
+   "key": "15min|WARNING|2026-12-30T21:45:00+00:00",
+   "tf": "15min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T22:00:00+00:00",
+   "price": 3522.65,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "5min|WARNING|2026-12-30T21:45:00+00:00",
+   "tf": "5min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T21:50:00+00:00",
+   "price": 3522.05,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "15min|WARNING|2026-12-30T20:30:00+00:00",
+   "tf": "15min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T20:45:00+00:00",
+   "price": 3526.15,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "5min|WARNING|2026-12-30T20:20:00+00:00",
+   "tf": "5min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T20:25:00+00:00",
+   "price": 3522.55,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "5min|WARNING|2026-12-30T19:40:00+00:00",
+   "tf": "5min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T19:45:00+00:00",
+   "price": 3523.45,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "15min|WARNING|2026-12-30T19:00:00+00:00",
+   "tf": "15min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T19:15:00+00:00",
+   "price": 3530.35,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
+   "key": "5min|WARNING|2026-12-30T18:40:00+00:00",
+   "tf": "5min",
+   "event": "WARNING",
+   "bar_close": "2026-12-30T18:45:00+00:00",
+   "price": 3525.25,
+   "note": "HOLD (warning: closed past slow EMA)"
+  },
+  {
    "key": "5min|WARNING|2026-12-30T17:55:00+00:00",
    "tf": "5min",
    "event": "WARNING",
@@ -3465,63 +3521,6 @@
    "bar_close": "2026-12-07T15:45:00+00:00",
    "price": 3766.53,
    "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "15min|WARNING|2026-12-07T15:30:00+00:00",
-   "tf": "15min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T15:45:00+00:00",
-   "price": 3766.53,
-   "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "5min|WARNING|2026-12-07T14:30:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T14:35:00+00:00",
-   "price": 3762.63,
-   "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "5min|WARNING|2026-12-07T13:50:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T13:55:00+00:00",
-   "price": 3757.55,
-   "note": "HOLD (warning: closed past slow EMA)",
-   "notified": "2026-12-07T14:14:49.720944+00:00"
-  },
-  {
-   "key": "15min|WARNING|2026-12-07T10:30:00+00:00",
-   "tf": "15min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T10:45:00+00:00",
-   "price": 3769.25,
-   "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "5min|WARNING|2026-12-07T10:25:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T10:30:00+00:00",
-   "price": 3779.45,
-   "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "15min|WARNING|2026-12-07T09:45:00+00:00",
-   "tf": "15min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T10:00:00+00:00",
-   "price": 3776.05,
-   "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "5min|WARNING|2026-12-07T09:40:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-12-07T09:45:00+00:00",
-   "price": 3782.45,
-   "note": "HOLD (warning: closed past slow EMA)"
   }
  ],
  "seen": [
@@ -4260,6 +4259,9 @@
   "15min|WARNING|2026-12-21T13:00:00+00:00",
   "15min|WARNING|2026-12-22T03:00:00+00:00",
   "15min|WARNING|2026-12-23T05:45:00+00:00",
+  "15min|WARNING|2026-12-30T19:00:00+00:00",
+  "15min|WARNING|2026-12-30T20:30:00+00:00",
+  "15min|WARNING|2026-12-30T21:45:00+00:00",
   "1day|BUY|2017-11-17T05:00:00+00:00",
   "1day|BUY|2017-12-26T05:00:00+00:00",
   "1day|BUY|2018-02-13T05:00:00+00:00",
@@ -6670,6 +6672,10 @@
   "5min|WARNING|2026-12-29T09:55:00+00:00",
   "5min|WARNING|2026-12-30T17:05:00+00:00",
   "5min|WARNING|2026-12-30T17:55:00+00:00",
+  "5min|WARNING|2026-12-30T18:40:00+00:00",
+  "5min|WARNING|2026-12-30T19:40:00+00:00",
+  "5min|WARNING|2026-12-30T20:20:00+00:00",
+  "5min|WARNING|2026-12-30T21:45:00+00:00",
   "news|Core PCE Price Index m/m|2026-12-23T13:30:00+00:00",
   "news|Core PPI m/m|2026-10-15T12:30:00+00:00",
   "news|Core Retail Sales m/m|2026-10-15T12:30:00+00:00",
