@@ -1,6 +1,49 @@
 {
  "events": [
   {
+   "key": "5min|SL|2026-12-30T01:15:00+00:00",
+   "tf": "5min",
+   "event": "SL",
+   "bar_close": "2026-12-30T01:20:00+00:00",
+   "price": 3540.08,
+   "r": -1.0,
+   "side": "SHORT",
+   "entry": 3536.88,
+   "note": "Stop loss hit"
+  },
+  {
+   "key": "5min|TP1|2026-12-30T01:10:00+00:00",
+   "tf": "5min",
+   "event": "TP1",
+   "bar_close": "2026-12-30T01:15:00+00:00",
+   "price": 3537.48,
+   "note": "TP1 reached: trade is working, keep holding"
+  },
+  {
+   "key": "5min|SELL|2026-12-30T01:05:00+00:00",
+   "tf": "5min",
+   "event": "SELL",
+   "bar_close": "2026-12-30T01:10:00+00:00",
+   "price": 3536.88,
+   "note": "NEW TRADE: place SL and TP now, then HOLD",
+   "side": "SHORT",
+   "entry": 3536.88,
+   "sl": 3539.02,
+   "tp1": 3534.74,
+   "tp2": 3532.59,
+   "tp3": 3531.52,
+   "sl_dist": 2.14,
+   "lots": 0.12,
+   "risk_pct": 0.46,
+   "risk_zar": 4.96,
+   "risk_acct": 27.74,
+   "acct_ccy": "USC",
+   "account": "cent",
+   "min_lot_pct": 0.0,
+   "no_edge": false,
+   "opened": "2026-12-30T01:10:00+00:00"
+  },
+  {
    "key": "15min|TP2|2026-12-29T10:30:00+00:00",
    "tf": "15min",
    "event": "TP2",
@@ -3428,30 +3471,6 @@
    "bar_close": "2026-12-04T22:00:00+00:00",
    "price": 3795.15,
    "note": "HOLD (warning: closed past slow EMA)"
-  },
-  {
-   "key": "15min|TP1|2026-12-04T19:00:00+00:00",
-   "tf": "15min",
-   "event": "TP1",
-   "bar_close": "2026-12-04T19:15:00+00:00",
-   "price": 3783.45,
-   "note": "TP1 reached: trade is working, keep holding"
-  },
-  {
-   "key": "5min|TP1|2026-12-04T19:05:00+00:00",
-   "tf": "5min",
-   "event": "TP1",
-   "bar_close": "2026-12-04T19:10:00+00:00",
-   "price": 3781.75,
-   "note": "TP1 reached: trade is working, keep holding"
-  },
-  {
-   "key": "5min|WARNING|2026-12-04T14:45:00+00:00",
-   "tf": "5min",
-   "event": "WARNING",
-   "bar_close": "2026-12-04T14:50:00+00:00",
-   "price": 3719.37,
-   "note": "HOLD (warning: rejection confirmed)"
   }
  ],
  "seen": [
@@ -5633,6 +5652,7 @@
   "5min|SELL|2026-12-28T15:45:00+00:00",
   "5min|SELL|2026-12-28T16:30:00+00:00",
   "5min|SELL|2026-12-29T09:30:00+00:00",
+  "5min|SELL|2026-12-30T01:05:00+00:00",
   "5min|SL|2026-08-06T19:15:00+00:00",
   "5min|SL|2026-08-06T23:25:00+00:00",
   "5min|SL|2026-08-09T23:55:00+00:00",
@@ -5856,6 +5876,7 @@
   "5min|SL|2026-12-28T10:45:00+00:00",
   "5min|SL|2026-12-28T15:55:00+00:00",
   "5min|SL|2026-12-28T16:45:00+00:00",
+  "5min|SL|2026-12-30T01:15:00+00:00",
   "5min|TP1|2026-08-07T04:00:00+00:00",
   "5min|TP1|2026-08-10T04:55:00+00:00",
   "5min|TP1|2026-08-10T15:05:00+00:00",
@@ -6043,6 +6064,7 @@
   "5min|TP1|2026-12-28T07:15:00+00:00",
   "5min|TP1|2026-12-28T07:35:00+00:00",
   "5min|TP1|2026-12-29T09:50:00+00:00",
+  "5min|TP1|2026-12-30T01:10:00+00:00",
   "5min|TP2|2026-08-07T05:55:00+00:00",
   "5min|TP2|2026-08-10T05:45:00+00:00",
   "5min|TP2|2026-08-10T15:50:00+00:00",
