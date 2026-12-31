@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-31T04:59:53.264063+00:00",
+ "generated": "2026-12-31T12:55:43.883094+00:00",
  "session": {
   "code": "QUIET",
   "label": "Asia session"
@@ -7,9 +7,9 @@
  "usdzar": 17.9545,
  "usdzar_source": "open.er-api.com",
  "sources": {
-  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -11.37 to spot",
-  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -11.37 to spot",
-  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -10.37 to spot"
+  "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -14.91 to spot",
+  "15min": "Yahoo \u00b7 gold futures (GC=F) shifted -14.91 to spot",
+  "1day": "Yahoo \u00b7 gold futures (GC=F) shifted -14.91 to spot"
  },
  "config": {
   "account": "cent",
@@ -54,82 +54,105 @@
  "timeframes": {
   "5min": {
    "tf": "5min",
-   "last_bar_close": "2026-12-31T04:55:00+00:00",
-   "last_price": 3578.33,
-   "atr": 4.57,
-   "ema_fast": 3573.85,
-   "ema_slow": 3563.01,
-   "ema_trend": 3609.83,
+   "last_bar_close": "2026-12-31T12:09:58+00:00",
+   "last_price": 3552.09,
+   "atr": 3.1,
+   "ema_fast": 3553.04,
+   "ema_slow": 3554.19,
+   "ema_trend": 3603.0,
    "trend": "DOWN",
-   "position": null,
-   "advice": "WAIT for a signal",
+   "position": {
+    "side": "SHORT",
+    "entry": 3554.49,
+    "sl": 3560.16,
+    "tp1": 3548.82,
+    "tp2": 3543.15,
+    "tp3": 3540.32,
+    "sl_dist": 5.67,
+    "lots": 0.05,
+    "risk_pct": 0.5,
+    "risk_zar": 5.37,
+    "risk_acct": 29.9,
+    "acct_ccy": "USC",
+    "account": "cent",
+    "min_lot_pct": 0.1,
+    "no_edge": false,
+    "opened": "2026-12-31T10:15:00+00:00",
+    "tp1_hit": true,
+    "tp2_hit": false,
+    "live_r": 0.42,
+    "bars_open": 22,
+    "still_enterable": false,
+    "advice": "HOLD: trend intact, let it run"
+   },
+   "advice": "HOLD: trend intact, let it run",
    "stats": {
-    "trades": 103,
-    "win_rate": 0.3204,
-    "avg_win": 2.4281,
-    "avg_loss": 1.0788,
-    "payoff": 2.2508,
-    "kelly": 0.0184,
+    "trades": 106,
+    "win_rate": 0.3208,
+    "avg_win": 2.4312,
+    "avg_loss": 1.0767,
+    "payoff": 2.258,
+    "kelly": 0.0199,
     "kelly_ready": true,
     "no_edge": false,
-    "risk_pct": 0.461,
-    "total_r": 4.6123,
-    "expectancy": 0.0448,
-    "max_dd": 12.6218
+    "risk_pct": 0.4983,
+    "total_r": 5.1365,
+    "expectancy": 0.0485,
+    "max_dd": 14.7616
    },
    "next_trade": {
-    "risk_pct": 0.46,
-    "risk_zar": 4.97,
-    "risk_acct": 27.66,
-    "typical_lots": 0.04,
+    "risk_pct": 0.5,
+    "risk_zar": 5.37,
+    "risk_acct": 29.9,
+    "typical_lots": 0.07,
     "min_lot_pct": 0.1
    },
-   "bars": 13449,
-   "from_": "2026-10-20T04:00:00+00:00"
+   "bars": 13265,
+   "from_": "2026-10-21T04:00:00+00:00"
   },
   "15min": {
    "tf": "15min",
-   "last_bar_close": "2026-12-31T04:45:00+00:00",
-   "last_price": 3574.63,
-   "atr": 7.96,
-   "ema_fast": 3565.06,
-   "ema_slow": 3550.5,
-   "ema_trend": 3556.43,
-   "trend": "UP",
+   "last_bar_close": "2026-12-31T12:19:58+00:00",
+   "last_price": 3552.09,
+   "atr": 6.27,
+   "ema_fast": 3553.21,
+   "ema_slow": 3554.95,
+   "ema_trend": 3554.42,
+   "trend": "DOWN",
    "position": null,
    "advice": "NO EDGE on this timeframe: don't trade it",
    "stats": {
-    "trades": 56,
-    "win_rate": 0.2143,
-    "avg_win": 2.7754,
-    "avg_loss": 0.9981,
-    "payoff": 2.7806,
-    "kelly": -0.0683,
+    "trades": 57,
+    "win_rate": 0.2105,
+    "avg_win": 2.7766,
+    "avg_loss": 0.9989,
+    "payoff": 2.7795,
+    "kelly": -0.0735,
     "kelly_ready": true,
     "no_edge": true,
     "risk_pct": 0.0,
-    "total_r": -10.6124,
-    "expectancy": -0.1895,
-    "max_dd": 16.1796
+    "total_r": -11.6332,
+    "expectancy": -0.2041,
+    "max_dd": 16.1805
    },
    "next_trade": {
     "risk_pct": 0.0,
     "risk_zar": 0.0,
     "risk_acct": 0.0,
     "typical_lots": 0.0,
-    "min_lot_pct": 0.2
+    "min_lot_pct": 0.1
    },
-   "bars": 4495,
-   "from_": "2026-10-20T04:00:00+00:00"
+   "bars": 4434,
+   "from_": "2026-10-21T04:00:00+00:00"
   },
   "1day": {
    "tf": "1day",
-   "last_bar_close": "2026-12-30T05:00:00+00:00",
-   "last_price": 3553.83,
-   "atr": 94.3,
-   "ema_fast": 3623.2,
-   "ema_slow": 3675.72,
-   "ema_trend": 4105.62,
+   "last_bar_close": "2026-12-31T05:00:00+00:00",
+   "last_price": 3518.69,
+   "atr": 91.72,
+   "ema_fast": 3598.67,
+   "ema_slow": 3657.32,
+   "ema_trend": 4095.29,
    "trend": "DOWN",
    "position": null,
    "advice": "WAIT for a signal",
@@ -154,7 +177,7 @@
     "typical_lots": 0.0,
     "min_lot_pct": 2.0
    },
-   "bars": 2513,
+   "bars": 2514,
    "from_": "2017-01-03T05:00:00+00:00"
   }
  }
