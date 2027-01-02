@@ -1,10 +1,10 @@
 {
- "generated": "2027-01-01T22:44:46.222290+00:00",
+ "generated": "2027-01-02T02:56:23.028863+00:00",
  "session": {
   "code": "CLOSED",
   "label": "Market closed"
  },
- "usdzar": 18.019,
+ "usdzar": 18.0193,
  "usdzar_source": "open.er-api.com",
  "sources": {
   "5min": "Yahoo \u00b7 gold futures (GC=F) shifted -11.27 to spot",
